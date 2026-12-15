@@ -10,8 +10,9 @@ the supplied prep guide and verified against documentation.
 
 Published site: https://notes.thomasmiller.cv.
 Source repository: https://github.com/WTMx3/tom-study-notes.
-Cloudflare Workers builds the repository with `npm run build` and deploys its
-static assets with `npx wrangler deploy`. The Worker name is `tom-study-notes`;
+Cloudflare Workers automatically builds pushes to `codex/publish-notes` (the
+repository's default and production branch) with `npm run build` and deploys its
+static assets with `npx wrangler@4.173.1 deploy`. The Worker name is `tom-study-notes`;
 its assets directory and SPA fallback are configured in `wrangler.jsonc`.
 Study progress and personal notes remain browser-local; use library backup export
 and restore to move them from localhost to the published domain.
